@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <title>Sinaw IT — Beranda</title>
+  <script src="./support.js"></script>
+</head>
+
+<body>
+  <x-dc>
+    <helmet>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet">
+      <style>
+        body {
+          margin: 0
+        }
+
+        a {
+          color: #2443D6
+        }
+
+        a:hover {
+          color: #1A33A8
+        }
+      </style>
+    </helmet>
+    <div
+      style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #14161C; background: #FFFFFF; font-size: 16px; line-height: 1.55">
+
+      <!-- 1. NAVBAR (KD-08: menu ringkas, satu CTA) -->
+      <header style="position: sticky; top: 0; z-index: 5; background: #FFFFFF; border-bottom: 1px solid #E4E7EF">
+        <nav
+          style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px">
+          <a href="#beranda"
+            style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #14161C; font-weight: 800; font-size: 20px">
+            <span
+              style="width: 36px; height: 36px; border-radius: 10px; background: #2443D6; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 17px">S</span>
+            Sinaw IT
+          </a>
+          <div
+            style="display: flex; flex-wrap: wrap; gap: 4px 22px; flex: 1 1 360px; font-weight: 600; font-size: 15px">
+            <a href="#jalur" style="color: #3A4050; text-decoration: none; padding: 10px 0">Jalur Belajar</a>
+            <a href="#fitur" style="color: #3A4050; text-decoration: none; padding: 10px 0">Fitur</a>
+            <a href="#cara" style="color: #3A4050; text-decoration: none; padding: 10px 0">Cara Kerja</a>
+            <a href="#harga" style="color: #3A4050; text-decoration: none; padding: 10px 0">Harga</a>
+            <a href="#faq" style="color: #3A4050; text-decoration: none; padding: 10px 0">FAQ</a>
+          </div>
+          <div style="display: flex; gap: 10px; align-items: center">
+            <a href="Dashboard.dc.html"
+              style="color: #14161C; text-decoration: none; font-weight: 600; padding: 11px 16px">Masuk</a>
+            <a href="Dashboard.dc.html"
+              style="background: #2443D6; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 11px 20px; border-radius: 10px">Coba
+              Gratis</a>
+          </div>
+        </nav>
+      </header>
+
+      <!-- 2. HERO (KD-01, KD-02, KD-07) -->
+      <section id="beranda" style="background: #F2F5FF; padding: 64px 24px 72px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+          <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 22px">
+            <p style="margin: 0; font-weight: 700; color: #2443D6; font-size: 15px">Platform belajar IT mandiri untuk
+              mahasiswa</p>
+            <h1 style="margin: 0; font-size: 52px; line-height: 1.05; font-weight: 800; text-wrap: balance">Belajar
+              sendiri, tapi tidak sendirian.</h1>
+            <p style="margin: 0; font-size: 18px; color: #454B5C; max-width: 34em">Jalur belajar yang tertata per modul,
+              tutor dan AI yang siap ditanya saat bingung, latihan soal, dan laporan kemajuan yang selalu terlihat.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px">
+              <a href="Dashboard.dc.html"
+                style="background: #2443D6; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 12px; font-size: 16px">Coba
+                Gratis</a>
+              <a href="#jalur"
+                style="background: #FFFFFF; color: #14161C; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 12px; border: 1px solid #CBD2E3; font-size: 16px">Lihat
+                jalur belajar</a>
+            </div>
+            <p style="margin: 0; font-size: 14px; color: #545B6B">Paket gratis tanpa kartu kredit · Harga paket
+              ditampilkan terbuka</p>
+          </div>
+          <!-- gambar hero: pratinjau dashboard -->
+          <div style="flex: 1 1 440px; position: relative; min-height: 420px">
+            <div
+              style="position: absolute; inset: 20px 40px 30px 0; background: #FFFFFF; border-radius: 20px; box-shadow: 0 24px 60px rgba(36,67,214,0.16); padding: 26px; display: flex; flex-direction: column; gap: 16px">
+              <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+                <strong style="font-size: 17px">Dasar Pemrograman Web</strong>
+                <span style="font-size: 14px; color: #545B6B; white-space: nowrap">5 dari 8 modul</span>
+              </div>
+              <div style="height: 10px; background: #E6EAF5; border-radius: 99px">
+                <div style="width: 62%; height: 100%; background: #2443D6; border-radius: 99px"></div>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 6px">
+                <div
+                  style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; background: #F6F7FB">
+                  <span
+                    style="width: 22px; height: 22px; border-radius: 50%; background: #1F7A4D; flex: none"></span><span
+                    style="flex: 1">HTML &amp; struktur halaman</span><span
+                    style="font-size: 13px; font-weight: 700; color: #1F7A4D">Selesai</span></div>
+                <div
+                  style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; background: #EAEEFF">
+                  <span
+                    style="width: 22px; height: 22px; border-radius: 50%; border: 6px solid #2443D6; box-sizing: border-box; flex: none"></span><span
+                    style="flex: 1">CSS layout: flex &amp; grid</span><span
+                    style="font-size: 13px; font-weight: 700; color: #2443D6">Sedang</span></div>
+                <div
+                  style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; background: #F6F7FB">
+                  <span
+                    style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid #A9B1C4; box-sizing: border-box; flex: none"></span><span
+                    style="flex: 1; color: #545B6B">JavaScript dasar</span><span
+                    style="font-size: 13px; font-weight: 700; color: #545B6B">Belum</span></div>
+              </div>
+            </div>
+            <div
+              style="position: absolute; right: 0; bottom: 0; width: 250px; background: #14161C; color: #FFFFFF; border-radius: 16px; padding: 16px 18px; box-shadow: 0 16px 40px rgba(20,22,28,0.25)">
+              <div style="font-size: 13px; color: #B9C2FF; font-weight: 700; margin-bottom: 6px">Tanya AI</div>
+              <div style="font-size: 15px">“Kenapa elemen saya tidak mau ke tengah?”</div>
+              <div style="font-size: 13px; color: #C9CEDA; margin-top: 8px">Jawaban + tautan ke bagian materi terkait
+              </div>
+            </div>
+            <div
+              style="position: absolute; left: -8px; top: 0; background: #FFC530; color: #14161C; font-weight: 800; font-size: 14px; padding: 10px 14px; border-radius: 12px; box-shadow: 0 10px 24px rgba(0,0,0,0.12)">
+              Runtun 7 hari · 340 poin</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. STRIP KEUNGGULAN (angka diisi tim) -->
+      <section style="border-bottom: 1px solid #E4E7EF; padding: 28px 24px">
+        <div
+          style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px 40px; justify-content: space-between">
+          <div style="flex: 1 1 200px">
+            <div style="font-size: 26px; font-weight: 800">[JUMLAH] modul</div>
+            <div style="color: #545B6B; font-size: 15px">tersusun dalam jalur belajar</div>
+          </div>
+          <div style="flex: 1 1 200px">
+            <div style="font-size: 26px; font-weight: 800">[JUMLAH] soal</div>
+            <div style="color: #545B6B; font-size: 15px">latihan dan simulasi ujian</div>
+          </div>
+          <div style="flex: 1 1 200px">
+            <div style="font-size: 26px; font-weight: 800">Tanya kapan saja</div>
+            <div style="color: #545B6B; font-size: 15px">AI langsung, tutor menyusul</div>
+          </div>
+          <div style="flex: 1 1 200px">
+            <div style="font-size: 26px; font-weight: 800">Bisa offline</div>
+            <div style="color: #545B6B; font-size: 15px">unduh materi untuk dibaca</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. MASALAH → SOLUSI (pola "Traditional vs BrightCHAMPS") -->
+      <section style="padding: 72px 24px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+          <h2
+            style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800; max-width: 22em; text-wrap: balance">
+            Hambatan belajar mandiri yang paling sering, dan jawabannya</h2>
+          <div
+            style="display: flex; flex-direction: column; border: 1px solid #E4E7EF; border-radius: 16px; overflow: hidden">
+            <div
+              style="display: flex; flex-wrap: wrap; background: #F6F7FB; font-weight: 700; font-size: 14px; color: #545B6B">
+              <div style="flex: 1 1 300px; padding: 14px 22px">Belajar sendiri biasanya…</div>
+              <div style="flex: 1 1 300px; padding: 14px 22px; color: #2443D6">Di Sinaw IT</div>
+            </div>
+            <sc-for list="{{rows}}" as="r" hint-placeholder-count="5">
+              <div style="display: flex; flex-wrap: wrap; border-top: 1px solid #E4E7EF">
+                <div style="flex: 1 1 300px; padding: 18px 22px; color: #454B5C">{{r.pain}}</div>
+                <div style="flex: 1 1 300px; padding: 18px 22px; font-weight: 600">{{r.fix}}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
