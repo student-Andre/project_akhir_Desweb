@@ -170,3 +170,171 @@
           </div>
         </div>
       </section>
+      
+      <!-- 5. FITUR UTAMA (KD-01 s.d. KD-06) -->
+      <section id="fitur" style="background: #F6F7FB; padding: 72px 24px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <h2 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800">Semua yang kamu butuhkan untuk
+              belajar mandiri</h2>
+            <p style="margin: 0; color: #454B5C; font-size: 17px; max-width: 40em">Enam fitur inti, diurutkan dari yang
+              paling dibutuhkan calon pengguna.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 20px">
+            <sc-for list="{{features}}" as="f" hint-placeholder-count="6">
+              <div
+                style="flex: 1 1 320px; background: #FFFFFF; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px; border: 1px solid #E4E7EF">
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+                  <span
+                    style="width: 44px; height: 44px; border-radius: 12px; background: #EAEEFF; display: flex; align-items: center; justify-content: center">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2443D6" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="{{f.icon}}"></path>
+                    </svg>
+                  </span>
+                  <span style="font-size: 13px; font-weight: 700; color: #545B6B">{{f.kd}}</span>
+                </div>
+                <h3 style="margin: 0; font-size: 19px; font-weight: 700">{{f.title}}</h3>
+                <p style="margin: 0; color: #454B5C; font-size: 15px">{{f.body}}</p>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. KATALOG JALUR BELAJAR + FILTER (KD-04, KD-06) -->
+      <section id="jalur" style="padding: 72px 24px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+            <div style="display: flex; flex-direction: column; gap: 10px">
+              <h2 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800">Pilih jalur belajarmu</h2>
+              <p style="margin: 0; color: #454B5C; font-size: 17px">Setiap jalur dibagi per modul, dengan urutan yang
+                jelas dari dasar.</p>
+            </div>
+            <p style="margin: 0; font-size: 13px; color: #545B6B">Contoh isi katalog</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px">
+            <sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+              <sc-if value="{{c.active}}" hint-placeholder-val="{{false}}">
+                <button type="button" onClick="{{c.pick}}"
+                  style="font: inherit; font-weight: 700; font-size: 15px; padding: 10px 18px; min-height: 44px; border-radius: 99px; border: 1px solid #2443D6; background: #2443D6; color: #FFFFFF; cursor: pointer">{{c.label}}</button>
+              </sc-if>
+              <sc-if value="{{c.inactive}}" hint-placeholder-val="{{true}}">
+                <button type="button" onClick="{{c.pick}}"
+                  style="font: inherit; font-weight: 600; font-size: 15px; padding: 10px 18px; min-height: 44px; border-radius: 99px; border: 1px solid #CBD2E3; background: #FFFFFF; color: #14161C; cursor: pointer">{{c.label}}</button>
+              </sc-if>
+            </sc-for>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 20px">
+            <sc-for list="{{courses}}" as="k" hint-placeholder-count="6">
+              <div
+                style="flex: 1 1 340px; border: 1px solid #E4E7EF; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF">
+                <div
+                  style="height: 120px; background: {{k.tint}}; display: flex; align-items: flex-end; padding: 16px 20px">
+                  <span
+                    style="background: #FFFFFF; font-size: 13px; font-weight: 700; padding: 6px 10px; border-radius: 8px">{{k.cat}}</span>
+                </div>
+                <div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+                  <h3 style="margin: 0; font-size: 19px; font-weight: 700">{{k.title}}</h3>
+                  <div style="display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: #545B6B">
+                    <span>{{k.level}}</span><span>{{k.modules}} modul</span><span>{{k.soal}} soal</span><span>Bisa
+                      diunduh</span>
+                  </div>
+                  <div
+                    style="margin-top: auto; padding-top: 8px; display: flex; justify-content: space-between; align-items: center; gap: 12px">
+                    <span style="font-size: 14px; font-weight: 700; color: #1F7A4D">{{k.price}}</span>
+                    <a href="Dashboard.dc.html" style="font-weight: 700; text-decoration: none; padding: 10px 0">Mulai
+                      jalur →</a>
+                  </div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CARA KERJA 4 LANGKAH (user flow laporan 5.4) -->
+      <section id="cara" style="background: #14161C; color: #FFFFFF; padding: 72px 24px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+          <h2 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800">Cara kerjanya</h2>
+          <div style="display: flex; flex-wrap: wrap; gap: 20px">
+            <sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+              <div
+                style="flex: 1 1 240px; display: flex; flex-direction: column; gap: 12px; padding: 24px; border-radius: 16px; background: #22252E">
+                <span
+                  style="width: 44px; height: 44px; border-radius: 50%; background: #FFC530; color: #14161C; font-weight: 800; font-size: 18px; display: flex; align-items: center; justify-content: center">{{s.n}}</span>
+                <h3 style="margin: 0; font-size: 19px; font-weight: 700">{{s.title}}</h3>
+                <p style="margin: 0; color: #C9CEDA; font-size: 15px">{{s.body}}</p>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. GAMIFIKASI (KD-03) -->
+      <section style="padding: 72px 24px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+          <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 16px">
+            <h2 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800; text-wrap: balance">Poin,
+              lencana, dan papan peringkat agar tetap semangat</h2>
+            <p style="margin: 0; color: #454B5C; font-size: 17px">Setiap modul selesai, soal benar, dan hari belajar
+              beruntun menambah poin. Target mingguan terlihat di dashboard.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px">
+              <span
+                style="padding: 10px 14px; border-radius: 12px; background: #FFF4D1; font-weight: 700; font-size: 14px">Lencana
+                “Modul Pertama”</span>
+              <span
+                style="padding: 10px 14px; border-radius: 12px; background: #FFF4D1; font-weight: 700; font-size: 14px">Lencana
+                “Runtun 7 Hari”</span>
+              <span
+                style="padding: 10px 14px; border-radius: 12px; background: #FFF4D1; font-weight: 700; font-size: 14px">Lencana
+                “Lulus Simulasi”</span>
+            </div>
+          </div>
+          <div
+            style="flex: 1 1 380px; border: 1px solid #E4E7EF; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 8px">
+            <div style="display: flex; justify-content: space-between; font-weight: 700"><span>Papan peringkat minggu
+                ini</span><span style="font-size: 13px; color: #545B6B">Contoh</span></div>
+            <sc-for list="{{board}}" as="b" hint-placeholder-count="5">
+              <div
+                style="display: flex; align-items: center; gap: 14px; padding: 10px 12px; border-radius: 10px; background: {{b.bg}}">
+                <span style="width: 24px; font-weight: 800; color: #545B6B">{{b.rank}}</span>
+                <span style="width: 34px; height: 34px; border-radius: 50%; background: #CBD2E3; flex: none"></span>
+                <span style="flex: 1; font-weight: 600">{{b.name}}</span>
+                <span style="font-weight: 800; white-space: nowrap">{{b.pts}} poin</span>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. HARGA TRANSPARAN (KD-07) -->
+      <section id="harga" style="background: #F2F5FF; padding: 72px 24px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <h2 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800">Harga jelas sejak awal</h2>
+            <p style="margin: 0; color: #454B5C; font-size: 17px">Mulai gratis. Naik paket hanya kalau butuh.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+            <sc-for list="{{plans}}" as="p" hint-placeholder-count="3">
+              <div
+                style="flex: 1 1 300px; background: #FFFFFF; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 14px; border: {{p.border}}">
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px">
+                  <h3 style="margin: 0; font-size: 20px; font-weight: 800">{{p.name}}</h3><span
+                    style="font-size: 13px; font-weight: 700; color: #2443D6">{{p.tag}}</span>
+                </div>
+                <div style="font-size: 30px; font-weight: 800; white-space: nowrap">{{p.price}}</div>
+                <p style="margin: 0; color: #545B6B; font-size: 15px">{{p.desc}}</p>
+                <ul
+                  style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+                  <sc-for list="{{p.items}}" as="it" hint-placeholder-count="4">
+                    <li>{{it}}</li>
+                  </sc-for>
+                </ul>
+                <a href="Dashboard.dc.html"
+                  style="margin-top: auto; text-align: center; text-decoration: none; font-weight: 700; padding: 13px 18px; border-radius: 12px; background: {{p.btnBg}}; color: {{p.btnInk}}; border: 1px solid #2443D6">{{p.cta}}</a>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </section>
