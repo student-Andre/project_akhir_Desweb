@@ -338,3 +338,172 @@
           </div>
         </div>
       </section>
+      
+      <!-- 10. TESTIMONI (dikosongkan sampai uji prototipe) -->
+      <section style="padding: 72px 24px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+          <h2 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800">Kata mereka yang sudah mencoba</h2>
+          <div style="display: flex; flex-wrap: wrap; gap: 20px">
+            <div
+              style="flex: 1 1 300px; min-height: 170px; border: 2px dashed #CBD2E3; border-radius: 16px; padding: 24px; color: #545B6B; display: flex; flex-direction: column; justify-content: space-between">
+              <span>[KUTIPAN TESTIMONI PENGGUNA 1]</span><span style="font-weight: 700">[Nama · Program studi]</span>
+            </div>
+            <div
+              style="flex: 1 1 300px; min-height: 170px; border: 2px dashed #CBD2E3; border-radius: 16px; padding: 24px; color: #545B6B; display: flex; flex-direction: column; justify-content: space-between">
+              <span>[KUTIPAN TESTIMONI PENGGUNA 2]</span><span style="font-weight: 700">[Nama · Program studi]</span>
+            </div>
+            <div
+              style="flex: 1 1 300px; min-height: 170px; border: 2px dashed #CBD2E3; border-radius: 16px; padding: 24px; color: #545B6B; display: flex; flex-direction: column; justify-content: space-between">
+              <span>[KUTIPAN TESTIMONI PENGGUNA 3]</span><span style="font-weight: 700">[Nama · Program studi]</span>
+            </div>
+          </div>
+          <p style="margin: 0; font-size: 14px; color: #545B6B">Diisi dari hasil uji kegunaan prototipe, bukan dikarang.
+          </p>
+        </div>
+      </section>
+
+      <!-- 11. FAQ BERTAB -->
+      <section id="faq" style="background: #F6F7FB; padding: 72px 24px">
+        <div style="max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+          <h2 style="margin: 0; font-size: 38px; line-height: 1.1; font-weight: 800">Pertanyaan yang sering diajukan
+          </h2>
+          <div role="tablist" style="display: flex; flex-wrap: wrap; gap: 8px">
+            <sc-for list="{{tabs}}" as="t" hint-placeholder-count="3">
+              <sc-if value="{{t.active}}" hint-placeholder-val="{{false}}">
+                <button type="button" role="tab" aria-selected="true" onClick="{{t.pick}}"
+                  style="font: inherit; font-weight: 700; font-size: 15px; padding: 10px 18px; min-height: 44px; border-radius: 10px; border: 0; background: #14161C; color: #FFFFFF; cursor: pointer">{{t.label}}</button>
+              </sc-if>
+              <sc-if value="{{t.inactive}}" hint-placeholder-val="{{true}}">
+                <button type="button" role="tab" aria-selected="false" onClick="{{t.pick}}"
+                  style="font: inherit; font-weight: 600; font-size: 15px; padding: 10px 18px; min-height: 44px; border-radius: 10px; border: 1px solid #CBD2E3; background: #FFFFFF; color: #14161C; cursor: pointer">{{t.label}}</button>
+              </sc-if>
+            </sc-for>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <sc-for list="{{faqs}}" as="q" hint-placeholder-count="3">
+              <details style="background: #FFFFFF; border: 1px solid #E4E7EF; border-radius: 12px; padding: 4px 20px">
+                <summary style="cursor: pointer; font-weight: 700; padding: 14px 0; min-height: 24px">{{q.q}}</summary>
+                <p style="margin: 0 0 16px; color: #454B5C">{{q.a}}</p>
+              </details>
+            </sc-for>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. CTA PENUTUP + FOOTER -->
+      <section style="background: #2443D6; color: #FFFFFF; padding: 64px 24px">
+        <div
+          style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px">
+          <h2
+            style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 800; flex: 1 1 420px; text-wrap: balance">
+            Mulai modul pertamamu hari ini, gratis.</h2>
+          <a href="Dashboard.dc.html"
+            style="background: #FFC530; color: #14161C; text-decoration: none; font-weight: 800; padding: 15px 26px; border-radius: 12px">Coba
+            Gratis</a>
+        </div>
+      </section>
+      <footer style="background: #14161C; color: #C9CEDA; padding: 48px 24px 28px; font-size: 15px">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+          <div style="display: flex; flex-wrap: wrap; gap: 32px">
+            <div style="flex: 2 1 260px; display: flex; flex-direction: column; gap: 10px"><strong
+                style="color: #FFFFFF; font-size: 20px">Sinaw IT</strong><span>Website pendidikan untuk belajar IT
+                secara online dan mandiri.</span></div>
+            <div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px"><strong
+                style="color: #FFFFFF">Belajar</strong><a href="#jalur" style="color: #C9CEDA">Jalur belajar</a><a
+                href="#fitur" style="color: #C9CEDA">Bank soal</a><a href="#fitur" style="color: #C9CEDA">Tanya
+                tutor/AI</a></div>
+            <div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px"><strong
+                style="color: #FFFFFF">Bantuan</strong><a href="#faq" style="color: #C9CEDA">FAQ</a><a href="#harga"
+                style="color: #C9CEDA">Harga</a><span>[EMAIL KONTAK]</span></div>
+            <div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px"><strong
+                style="color: #FFFFFF">Tentang</strong><span>Tim pengembang</span><span>Kebijakan
+                privasi</span><span>Syarat layanan</span></div>
+          </div>
+          <div style="border-top: 1px solid #2E323D; padding-top: 18px; font-size: 14px">© 2026 Sinaw IT · Prototipe
+            tugas Desain Web</div>
+        </div>
+      </footer>
+
+    </div>
+  </x-dc>
+  <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const cat = st.cat || 'Semua', tab = st.tab || 'Belajar';
+    const icons = {
+      chart: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
+      chat: 'M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z',
+      star: 'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z',
+      path: 'M5 19h4a3 3 0 0 0 0-6H15a3 3 0 0 0 0-6h4M5 19a1 1 0 1 1-2 0 1 1 0 0 1 2 0zM21 7a1 1 0 1 1-2 0 1 1 0 0 1 2 0z',
+      timer: 'M12 8v5l3 2M9 2h6M12 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16z',
+      down: 'M12 4v11M7 10l5 5 5-5M4 20h16'
+    };
+    const cats = ['Semua', 'Pemrograman', 'Basis Data', 'Jaringan', 'UI/UX'];
+    const all = [
+      { cat: 'Pemrograman', title: 'Dasar Pemrograman Web', level: 'Pemula', modules: 8, soal: 120, price: 'Gratis', tint: '#DCE3FF' },
+      { cat: 'Pemrograman', title: 'JavaScript untuk Interaksi', level: 'Menengah', modules: 10, soal: 150, price: 'Pro', tint: '#FFE9B0' },
+      { cat: 'Basis Data', title: 'SQL dari Nol', level: 'Pemula', modules: 6, soal: 90, price: 'Gratis', tint: '#D5F0E2' },
+      { cat: 'Jaringan', title: 'Jaringan Komputer Dasar', level: 'Pemula', modules: 7, soal: 100, price: 'Pro', tint: '#E3E6EE' },
+      { cat: 'UI/UX', title: 'Riset Pengguna & Wireframe', level: 'Pemula', modules: 5, soal: 60, price: 'Gratis', tint: '#FFDCD3' },
+      { cat: 'Basis Data', title: 'Perancangan Basis Data', level: 'Menengah', modules: 8, soal: 110, price: 'Pro', tint: '#D5F0E2' }
+    ];
+    const faqSets = {
+      'Belajar': [
+        { q: 'Apakah materinya bisa dipelajari tanpa urutan?', a: 'Bisa, tetapi jalur belajar menyarankan urutan modul dan menandai status belum, sedang, dan selesai.' },
+        { q: 'Apakah materi bisa dibaca tanpa internet?', a: 'Ya, modul dapat diunduh dan dibaca offline. Kemajuan tersinkron saat kembali online.' },
+        { q: 'Seperti apa simulasi ujiannya?', a: 'Kumpulan soal dengan batas waktu, lalu skor dan pembahasan per soal.' }
+      ],
+      'Tutor & AI': [
+        { q: 'Kapan saya dijawab AI, kapan oleh tutor?', a: 'AI menjawab langsung dari halaman materi. Pertanyaan yang belum terjawab dapat diteruskan ke tutor.' },
+        { q: 'Apakah riwayat pertanyaan tersimpan?', a: 'Ya, riwayat pertanyaan tersimpan per modul agar mudah dibuka lagi.' }
+      ],
+      'Akun & Harga': [
+        { q: 'Apa saja yang gratis?', a: 'Sebagian jalur belajar, tanya AI dengan batas harian, dan laporan kemajuan dasar.' },
+        { q: 'Bisa berhenti langganan kapan saja?', a: '[KEBIJAKAN LANGGANAN DIISI TIM]' }
+      ]
+    };
+    return {
+      rows: [
+        { pain: 'Cepat bosan dan motivasi turun', fix: 'Poin, lencana, runtun harian, dan target yang terlihat' },
+        { pain: 'Bingung tapi tidak ada yang bisa ditanya', fix: 'Tombol Tanya AI di setiap halaman materi, diteruskan ke tutor bila perlu' },
+        { pain: 'Materi berserakan tanpa urutan', fix: 'Jalur belajar per topik, dibagi per modul dengan status' },
+        { pain: 'Biaya langganan terasa mahal', fix: 'Paket gratis dan harga paket ditampilkan terbuka' },
+        { pain: 'Tampilan website rumit', fix: 'Lima menu utama, satu tombol aksi, tata letak konsisten' }
+      ],
+      features: [
+        { kd: 'KD-01', icon: icons.chart, title: 'Laporan perkembangan', body: 'Persentase modul selesai, skor latihan, dan waktu belajar per minggu.' },
+        { kd: 'KD-02', icon: icons.chat, title: 'Tanya tutor / AI', body: 'Bertanya langsung dari halaman materi, lengkap dengan riwayat pertanyaan.' },
+        { kd: 'KD-03', icon: icons.star, title: 'Gamifikasi', body: 'Poin, lencana, dan papan peringkat untuk menjaga semangat.' },
+        { kd: 'KD-04', icon: icons.path, title: 'Jalur belajar terstruktur', body: 'Urutan modul yang jelas dengan penanda belum, sedang, selesai.' },
+        { kd: 'KD-05', icon: icons.timer, title: 'Bank soal & simulasi ujian', body: 'Latihan per modul dan simulasi berbatas waktu dengan pembahasan.' },
+        { kd: 'KD-06', icon: icons.down, title: 'Unduh materi offline', body: 'Simpan modul untuk dibaca tanpa koneksi internet.' }
+      ],
+      chips: cats.map((c) => ({ label: c, active: c === cat, inactive: c !== cat, pick: () => this.setState({ cat: c }) })),
+      courses: all.filter((k) => cat === 'Semua' || k.cat === cat),
+      steps: [
+        { n: '1', title: 'Pilih jalur', body: 'Tentukan topik dan level. Sistem menyusun urutan modulnya.' },
+        { n: '2', title: 'Pelajari modul', body: 'Baca, tonton, atau unduh materi untuk dibaca offline.' },
+        { n: '3', title: 'Tanya saat bingung', body: 'Ajukan pertanyaan ke AI atau tutor tanpa meninggalkan materi.' },
+        { n: '4', title: 'Latihan & pantau', body: 'Kerjakan soal dan simulasi, lalu lihat kemajuanmu di dashboard.' }
+      ],
+      board: [
+        { rank: '1', name: 'Pengguna A', pts: '1.240', bg: '#FFF4D1' },
+        { rank: '2', name: 'Pengguna B', pts: '1.105', bg: '#F6F7FB' },
+        { rank: '3', name: 'Pengguna C', pts: '980', bg: '#F6F7FB' },
+        { rank: '12', name: 'Kamu', pts: '340', bg: '#EAEEFF' }
+      ],
+      plans: [
+        { name: 'Gratis', tag: '', price: 'Rp0', desc: 'Untuk mencoba dan belajar dasar.', items: ['Jalur belajar pilihan', 'Tanya AI, batas harian', 'Laporan kemajuan dasar', 'Poin & lencana'], cta: 'Mulai gratis', border: '1px solid #E4E7EF', btnBg: '#FFFFFF', btnInk: '#2443D6' },
+        { name: 'Pro', tag: 'Paling lengkap', price: '[HARGA]/bulan', desc: 'Untuk yang belajar rutin setiap minggu.', items: ['Semua jalur belajar', 'Tanya AI tanpa batas + tutor', 'Bank soal & simulasi ujian', 'Unduh materi offline', 'Evaluasi soal adaptif (KD-09)'], cta: 'Pilih Pro', border: '2px solid #2443D6', btnBg: '#2443D6', btnInk: '#FFFFFF' },
+        { name: 'Kampus', tag: '', price: '[HARGA KELOMPOK]', desc: 'Untuk kelas atau himpunan mahasiswa.', items: ['Semua fitur Pro', 'Akun untuk satu kelas', 'Laporan kemajuan kelas'], cta: 'Hubungi kami', border: '1px solid #E4E7EF', btnBg: '#FFFFFF', btnInk: '#2443D6' }
+      ],
+      tabs: Object.keys(faqSets).map((t) => ({ label: t, active: t === tab, inactive: t !== tab, pick: () => this.setState({ tab: t }) })),
+      faqs: faqSets[tab] || []
+    };
+  }
+}
+</script>
+</body>
+
+</html>
